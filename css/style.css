@@ -1,0 +1,26 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101525;
+  color: #f2f4ff;
+}
+
+header, nav, main, aside, footer {
+  padding: 16px 24px;
+}
+
+header, nav, aside, footer {
+  background: #1b2340;
+}
+
+a {
+  color: #c4dcff;
+}
+
+nav a {
+  margin-right: 16px;
+}
+
+ img, audio, video {
+  max-width: 100%;
+}
